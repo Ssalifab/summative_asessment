@@ -1,0 +1,146 @@
+body {
+    background-color: #f8f9fc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+.container-custom {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stats-box {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    height: 100%;
+}
+
+.stats-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4e73df;
+    margin-bottom: 5px;
+}
+
+.stats-label {
+    font-size: 14px;
+    color: #5a5c69;
+}
+
+.form-container {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    height: 100%;
+}
+
+.form-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #4e73df;
+    margin-bottom: 20px;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #d1d3e2;
+    margin-bottom: 15px;
+}
+
+.file-upload {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.file-upload-btn {
+    background-color: #eaecf4;
+    color: #6e707e;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #d1d3e2;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.file-upload input[type=file] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-primary {
+    background-color: #4e73df;
+    border-color: #4e73df;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-secondary {
+    background-color: #858796;
+    border-color: #858796;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.product-table {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    margin-top: 30px;
+}
+
+.product-table thead {
+    background-color: #4e73df;
+    color: white;
+}
+.green {
+    color: green;
+}
+.black {
+    color: black;
+}
+.red {
+    color: red;
+}
+.orange {
+    color: orange;
+}
+
+.product-table th {
+    padding: 15px 10px;
+    font-weight: 700;
+}
+
+.product-table td {
+    padding: 15px 10px;
+    vertical-align: middle;
+    border-top: 1px solid #e3e6f0;
+}
+
+@media (max-width: 768px) {
+    .stats-box {
+        margin-bottom: 20px;
+    }
+}
